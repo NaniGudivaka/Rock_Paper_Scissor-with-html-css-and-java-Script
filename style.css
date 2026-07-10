@@ -1,0 +1,29 @@
+body{
+  background-color: rgb(25, 25, 25);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.heading{
+  font-size: 45px;
+}
+.images{
+  height: 50px;
+  
+}
+.btn-rps{
+  background-color: transparent;
+  border: 3px solid white;
+  width: 120px;
+  height: 120px;
+  border-radius: 60px;
+  cursor: pointer;
+
+}
+.result{
+  font-size: 30px;
+}
+.reset-btn{
+  cursor: pointer;
+  padding: 10px 15px;
+}
